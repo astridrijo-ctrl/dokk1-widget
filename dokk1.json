@@ -1,49 +1,1501 @@
 {
-  "updated": "2026-12-16T23:19:08.609702+01:00",
-  "date": "2026-12-16",
-  "count": 8,
+  "updated": "2026-12-17T00:00:14.805169+01:00",
+  "date": "2026-12-17",
+  "count": 167,
   "events": [
     {
-      "title": "Aarhus dengang i 1960’erne - og nu",
-      "place": "Dokk1, Rampetrin 5",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/aarhus-dengang-i-1960erne-og-nu-0"
+      "title": "AFLYST Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-02-03"
     },
     {
-      "title": "Crowdfunding",
-      "place": "Dokk1, Rampen",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/crowdfunding"
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-01-06"
     },
     {
-      "title": "De unge på afdeling vest",
-      "place": "Dokk1, Rampen",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/de-unge-pa-afdeling-vest"
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-01-13"
     },
     {
-      "title": "De ældre indsatte",
-      "place": "Dokk1, Demokrateket",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/de-aeldre-indsatte"
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-01-20"
     },
     {
-      "title": "Jeg er sgu min egen",
-      "place": "Dokk1, Demokrateket",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/jeg-er-sgu-min-egen"
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-01-27"
     },
     {
-      "title": "Kalk - en fortælling om et misforstået mineral",
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-02-10"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-02-17"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-02-24"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-03-03"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-03-10"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-03-17"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-03-24"
+    },
+    {
+      "title": "Papirværkstedet",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "09:30",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/papirvaerkstedet/2027-03-31"
+    },
+    {
+      "title": "Fællessang om formiddagen på Dokk1",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:00",
+      "end_iso": "2026-12-17T11:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/faellessang-om-formiddagen-pa-dokk1/2027-01-12"
+    },
+    {
+      "title": "Fællessang om formiddagen på Dokk1",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:00",
+      "end_iso": "2026-12-17T11:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/faellessang-om-formiddagen-pa-dokk1/2027-02-09"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2026-12-18"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-08"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-15"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-22"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-29"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-05"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-12"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-19"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-26"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-04"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-11"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-19"
+    },
+    {
+      "title": "Vi synger julen ind",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:30",
+      "end_iso": "2026-12-17T11:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/vi-synger-julen-ind"
+    },
+    {
+      "title": "Åben Spire - torsdag",
+      "place": "Ved rulletrappen, niveau 1",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:30",
+      "end_iso": "2026-12-17T11:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/aben-spire-torsdag/2026-12-17"
+    },
+    {
+      "title": "Åbningsceremoni Science Comes to Aarhus",
+      "place": "Rampen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "13:00",
+      "end_iso": "2026-12-17T13:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/skole/abningsceremoni-science-comes-aarhus-0"
+    },
+    {
+      "title": "Dig & din baby - Leg og peg",
+      "place": "Æsken",
+      "all_day": false,
+      "start": "10:30",
+      "end": "11:15",
+      "end_iso": "2026-12-17T11:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-leg-og-peg/2027-01-22"
+    },
+    {
+      "title": "Dig & din baby - Leg og peg",
+      "place": "Æsken",
+      "all_day": false,
+      "start": "10:30",
+      "end": "11:15",
+      "end_iso": "2026-12-17T11:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-leg-og-peg/2027-02-05"
+    },
+    {
+      "title": "Tulle og Skralle møder en drageunge",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "10:30",
+      "end": "11:30",
+      "end_iso": "2026-12-17T11:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/tulle-og-skralle-moder-en-drageunge"
+    },
+    {
+      "title": "Fortællingens dag på Dokk1",
+      "place": "Æsken",
+      "all_day": false,
+      "start": "11:00",
+      "end": "15:30",
+      "end_iso": "2026-12-17T15:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fortaellingens-dag-pa-dokk1-1"
+    },
+    {
+      "title": "Højtlæsning fra Dickens' \"Et Juleeventyr\" (mest for voksne)",
+      "place": "Lille Sal",
+      "all_day": false,
+      "start": "11:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/hojtlaesning-fra-dickens-et-juleeventyr-mest-voksne"
+    },
+    {
+      "title": "Robotten Ibber - Katrine Bille",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "11:00",
+      "end": "12:00",
+      "end_iso": "2026-12-17T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/robotten-ibber-katrine-bille"
+    },
+    {
+      "title": "Sy gaveposer",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "11:00",
+      "end": "15:00",
+      "end_iso": "2026-12-17T15:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/sy-gaveposer"
+    },
+    {
+      "title": "TEGN OG LYT MED PROJEKTORMAPPING",
+      "place": "Irislab",
+      "all_day": false,
+      "start": "11:00",
+      "end": "14:00",
+      "end_iso": "2026-12-17T14:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/tegn-og-lyt-med-projektormapping"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2026-12-17"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-07"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-14"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-21"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-28"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-04"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-11"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-25"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-04"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-11"
+    },
+    {
+      "title": "Fars legestue",
+      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
+      "all_day": false,
+      "start": "12:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-18"
+    },
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-17"
+    },
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-17T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-19"
+    },
+    {
+      "title": "Lyt i mørket: Mozarts 'Requiem'",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:00",
+      "end_iso": "2026-12-17T14:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/lyt-i-morket-mozarts-requiem-2"
+    },
+    {
+      "title": "Spørgehjørne for slægtsforskere",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "13:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-01-12"
+    },
+    {
+      "title": "Spørgehjørne for slægtsforskere",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "13:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-02-09"
+    },
+    {
+      "title": "Spørgehjørne for slægtsforskere",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "13:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-03-09"
+    },
+    {
+      "title": "Strikkecafé på Dokk1",
+      "place": "Hjørnet, Dokk1",
+      "all_day": false,
+      "start": "13:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02"
+    },
+    {
+      "title": "Oplev Vigga Bro – en magisk fortæller",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:15",
+      "end_iso": "2026-12-17T15:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/oplev-vigga-bro-en-magisk-fortaeller"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-01-13"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-02-10"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-17T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-03-10"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-20"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-27"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-03"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-17"
+    },
+    {
+      "title": "Rundvisning på Dokk1",
+      "place": "Informationen, Dokk1",
+      "all_day": false,
+      "start": "15:00",
+      "end": "16:15",
+      "end_iso": "2026-12-17T16:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/rundvisning-pa-dokk1/2027-02-03"
+    },
+    {
+      "title": "Rundvisning på Dokk1",
+      "place": "Informationen, Dokk1",
+      "all_day": false,
+      "start": "15:00",
+      "end": "16:15",
+      "end_iso": "2026-12-17T16:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/rundvisning-pa-dokk1/2027-03-03"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2026-12-17"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-07"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-14"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-21"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-28"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-04"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-11"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-25"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-04"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-11"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-18"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-09"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-10"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-23"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-24"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-02"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-03"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-09"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-10"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-16"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-17"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-23"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-24"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-30"
+    },
+    {
+      "title": "KREAværksted: Byg dit eget spil",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-12"
+    },
+    {
+      "title": "KREAværksted: Byg dit eget spil",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-13"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-26"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-27"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-02"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-03"
+    },
+    {
+      "title": "KREAværksted: Magiske tryllestave",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-19"
+    },
+    {
+      "title": "KREAværksted: Magiske tryllestave",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-20"
+    },
+    {
+      "title": "KREAværksted: Mit nye år",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-05"
+    },
+    {
+      "title": "KREAværksted: Mit nye år",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-06"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2026-12-17"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-14"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-21"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-28"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-04"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-11"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-25"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-03-04"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-03-11"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-03-18"
+    },
+    {
+      "title": "Verden er af lava",
+      "place": "Dokk1, Lillesal",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/verden-er-af-lava"
+    },
+    {
+      "title": "Åndelig oprustning - mød Svend Brinkmann, Thomas Aastrup Rømer og Christian Egander Skov",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/andelig-oprustning-mod-svend-brinkmann-thomas"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2026-12-17"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "17:15",
+      "end_iso": "2026-12-17T17:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-12"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-14"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-19"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-21"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-26"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-28"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-02"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-04"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-09"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-11"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-16"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-18"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-23"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-25"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-02"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-04"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-09"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-11"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-16"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-18"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-17T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-23"
+    },
+    {
+      "title": "Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "17:30",
+      "end_iso": "2026-12-17T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-hvem-skaerer-flaeskestegen-ud-0"
+    },
+    {
+      "title": "Repair Cafe",
+      "place": "Verdensrummet",
+      "all_day": false,
+      "start": "16:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-01-12"
+    },
+    {
+      "title": "Repair Cafe",
+      "place": "Verdensrummet",
+      "all_day": false,
+      "start": "16:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-01-26"
+    },
+    {
+      "title": "Repair Cafe",
+      "place": "Verdensrummet",
+      "all_day": false,
+      "start": "16:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-02-09"
+    },
+    {
+      "title": "Repair Cafe",
+      "place": "Verdensrummet",
+      "all_day": false,
+      "start": "16:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-02-23"
+    },
+    {
+      "title": "Repair Cafe",
+      "place": "Verdensrummet",
+      "all_day": false,
+      "start": "16:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-03-09"
+    },
+    {
+      "title": "Vibe Coding: Skab digitale projekter med AI",
+      "place": "Møderum 2",
+      "all_day": false,
+      "start": "16:30",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/vibe-coding-skab-digitale-projekter-med-ai"
+    },
+    {
+      "title": "Åbent Medieværksted i IRIS Lab",
+      "place": "IRIS Lab på niveau 2.2",
+      "all_day": false,
+      "start": "16:30",
+      "end": "18:00",
+      "end_iso": "2026-12-17T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-medievaerksted-i-iris-lab/2026-12-17"
+    },
+    {
+      "title": "Pigeliv",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:30",
+      "end_iso": "2026-12-17T18:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/pigeliv"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-01-07"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-01-21"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-02-04"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-02-18"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-03-04"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-17T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-03-18"
+    },
+    {
+      "title": "Common Thread: VIA Fashion Designs afgangsmodeshow 2026",
       "place": "Dokk1, Udsigten",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/kalk-en-fortaelling-om-et-misforstaet-mineral"
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-17T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/common-thread"
     },
     {
-      "title": "Mysteriet Jørgen – Genopstandelsen",
-      "place": "Dokk1, Demokrateket",
-      "all_day": true,
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/mysteriet-jorgen-genopstandelsen"
+      "title": "18. november, 18. november, 18. november…",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "20:15",
+      "end_iso": "2026-12-17T20:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/18-november-18-november-18-november"
+    },
+    {
+      "title": "Bag overskrifterne - mine møder i Mellemøsten",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/bag-overskrifterne-mine-moder-i-mellemosten"
+    },
+    {
+      "title": "En aften i Benjamin Koppels litterære univers",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "20:30",
+      "end_iso": "2026-12-17T20:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/en-aften-i-benjamin-koppels-litteraere-univers"
+    },
+    {
+      "title": "Hvordan forsvarer vi os mod hybridkrig?",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hvordan-forsvarer-vi-os-mod-hybridkrig"
+    },
+    {
+      "title": "Kend dig selv - og bliv en bedre partner",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/kend-dig-selv-og-bliv-en-bedre-partner"
+    },
+    {
+      "title": "Kroppen taler — lær at lytte",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/kroppen-taler-laer-lytte-1"
+    },
+    {
+      "title": "Lavt stofskifte – få viden, værktøjer og håb",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/lavt-stofskifte-fa-viden-vaerktojer-og-hab-1"
+    },
+    {
+      "title": "Liv mellem siderne",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-01-27"
+    },
+    {
+      "title": "Liv mellem siderne",
+      "place": "Verdensrummet - under Dokk1",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-02-24"
+    },
+    {
+      "title": "Livskraft og håb",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/livskraft-og-hab-1"
+    },
+    {
+      "title": "Ro i hovedet",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/ro-i-hovedet"
+    },
+    {
+      "title": "Sanseløs - om AI og kampen for det frie sind",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/sanselos-om-ai-og-kampen-det-frie-sind"
+    },
+    {
+      "title": "Supernerven – forbindelsen mellem din hjerne og tarm",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/supernerven-forbindelsen-mellem-din-hjerne-og"
+    },
+    {
+      "title": "Talk: Mysteriet Jørgen - Genopstandelsen",
+      "place": "Dokk1, Lillesal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/talk-mysteriet-jorgen-genopstandelsen"
+    },
+    {
+      "title": "Ude for uden",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/ude-uden"
+    },
+    {
+      "title": "EU - hvad nu?",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:30",
+      "end": "21:00",
+      "end_iso": "2026-12-17T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/eu-hvad-nu"
     },
     {
       "title": "Øniverser",
@@ -52,5 +1504,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/oniverser"
     }
   ],
-  "display": "HELE DAGEN  Aarhus dengang i 1960’erne - og nu\nDokk1, Rampetrin 5\n\nHELE DAGEN  Crowdfunding\nDokk1, Rampen\n\nHELE DAGEN  De unge på afdeling vest\nDokk1, Rampen\n\nHELE DAGEN  De ældre indsatte\nDokk1, Demokrateket\n\nHELE DAGEN  Jeg er sgu min egen\nDokk1, Demokrateket\n\nHELE DAGEN  Kalk - en fortælling om et misforstået mineral\nDokk1, Udsigten\n\nHELE DAGEN  Mysteriet Jørgen – Genopstandelsen\nDokk1, Demokrateket\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
+  "display": "09:30–12:00  AFLYST Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n09:30–12:00  Papirværkstedet\nVerdensrummet - under Dokk1\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–11:30  Vi synger julen ind\nLille sal\n\n10:00–11:30  Åben Spire - torsdag\nVed rulletrappen, niveau 1\n\n10:00–13:00  Åbningsceremoni Science Comes to Aarhus\nRampen\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n10:30–11:30  Tulle og Skralle møder en drageunge\nStore sal\n\n11:00–15:30  Fortællingens dag på Dokk1\nÆsken\n\n11:00–12:00  Højtlæsning fra Dickens' \"Et Juleeventyr\" (mest for voksne)\nLille Sal\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n11:00–15:00  Sy gaveposer\nVerdensrummet - under Dokk1\n\n11:00–14:00  TEGN OG LYT MED PROJEKTORMAPPING\nIrislab\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:00  Lyt i mørket: Mozarts 'Requiem'\nStore Sal\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–15:15  Oplev Vigga Bro – en magisk fortæller\nStore sal\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–17:30  Verden er af lava\nDokk1, Lillesal\n\n16:00–18:00  Åndelig oprustning - mød Svend Brinkmann, Thomas Aastrup Rømer og Christian Egander Skov\nStore sal\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–17:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–18:00  Vibe Coding: Skab digitale projekter med AI\nMøderum 2\n\n16:30–18:00  Åbent Medieværksted i IRIS Lab\nIRIS Lab på niveau 2.2\n\n17:00–18:30  Pigeliv\nLille sal\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n18:00–20:00  Common Thread: VIA Fashion Designs afgangsmodeshow 2026\nDokk1, Udsigten\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal\n\n19:00–21:00  Bag overskrifterne - mine møder i Mellemøsten\nStore sal\n\n19:00–20:30  En aften i Benjamin Koppels litterære univers\nStore sal\n\n19:00–21:00  Hvordan forsvarer vi os mod hybridkrig?\nStore sal\n\n19:00–21:00  Kend dig selv - og bliv en bedre partner\nStore sal\n\n19:00–21:00  Kroppen taler — lær at lytte\nStore sal\n\n19:00–21:00  Lavt stofskifte – få viden, værktøjer og håb\nStore sal\n\n19:00–21:00  Liv mellem siderne\nVerdensrummet - under Dokk1\n\n19:00–21:00  Liv mellem siderne\nVerdensrummet - under Dokk1\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Ro i hovedet\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:00–21:00  Talk: Mysteriet Jørgen - Genopstandelsen\nDokk1, Lillesal\n\n19:00–21:00  Ude for uden\nStore sal\n\n19:30–21:00  EU - hvad nu?\nStore sal\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
 }
