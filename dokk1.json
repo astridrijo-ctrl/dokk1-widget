@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-16T18:50:58.433000+01:00",
+  "updated": "2026-12-16T19:38:16.947608+01:00",
   "date": "2026-12-16",
-  "count": 23,
+  "count": 22,
   "events": [
-    {
-      "title": "Pigeliv",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "17:00",
-      "end": "18:30",
-      "end_iso": "2026-12-16T18:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/pigeliv"
-    },
     {
       "title": "The Fantasy Fellowship: Chapter 2",
       "place": "Undervisningslokale 1 (U1)",
@@ -187,5 +178,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/oniverser"
     }
   ],
-  "display": "17:00–18:30  Pigeliv\nLille sal\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal\n\n19:00–21:00  Bag overskrifterne - mine møder i Mellemøsten\nStore sal\n\n19:00–21:00  Hvordan forsvarer vi os mod hybridkrig?\nStore sal\n\n19:00–21:00  Kend dig selv - og bliv en bedre partner\nStore sal\n\n19:00–21:00  Kroppen taler — lær at lytte\nStore sal\n\n19:00–21:00  Lavt stofskifte – få viden, værktøjer og håb\nStore sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Ro i hovedet\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:30–21:00  EU - hvad nu?\nStore sal\n\nHELE DAGEN  Aarhus dengang i 1960’erne - og nu\nDokk1, Rampetrin 5\n\nHELE DAGEN  Crowdfunding\nDokk1, Rampen\n\nHELE DAGEN  De unge på afdeling vest\nDokk1, Rampen\n\nHELE DAGEN  De ældre indsatte\nDokk1, Demokrateket\n\nHELE DAGEN  Jeg er sgu min egen\nDokk1, Demokrateket\n\nHELE DAGEN  Kalk - en fortælling om et misforstået mineral\nDokk1, Udsigten\n\nHELE DAGEN  Mysteriet Jørgen – Genopstandelsen\nDokk1, Demokrateket\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
+  "display": "18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal\n\n19:00–21:00  Bag overskrifterne - mine møder i Mellemøsten\nStore sal\n\n19:00–21:00  Hvordan forsvarer vi os mod hybridkrig?\nStore sal\n\n19:00–21:00  Kend dig selv - og bliv en bedre partner\nStore sal\n\n19:00–21:00  Kroppen taler — lær at lytte\nStore sal\n\n19:00–21:00  Lavt stofskifte – få viden, værktøjer og håb\nStore sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Ro i hovedet\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:30–21:00  EU - hvad nu?\nStore sal\n\nHELE DAGEN  Aarhus dengang i 1960’erne - og nu\nDokk1, Rampetrin 5\n\nHELE DAGEN  Crowdfunding\nDokk1, Rampen\n\nHELE DAGEN  De unge på afdeling vest\nDokk1, Rampen\n\nHELE DAGEN  De ældre indsatte\nDokk1, Demokrateket\n\nHELE DAGEN  Jeg er sgu min egen\nDokk1, Demokrateket\n\nHELE DAGEN  Kalk - en fortælling om et misforstået mineral\nDokk1, Udsigten\n\nHELE DAGEN  Mysteriet Jørgen – Genopstandelsen\nDokk1, Demokrateket\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
 }
