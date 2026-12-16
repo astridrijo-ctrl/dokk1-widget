@@ -44,9 +44,41 @@ items.append({
     "position_anchor": "CENTER"
 })
 
-# Live arrangementer fra GitHub
+# Bibliotekets navn
+items.append(text(
+    "Bibliotek",
+    "AARHUS BIBLIOTEKERNE",
+    24, 20, 25
+))
+
+# Dagens dato
+items.append(text(
+    "Dato",
+    "$df(EEEE d. MMMM yyyy)$",
+    19, 20, 80
+))
+
+# Overskrift
+items.append(text(
+    "Overskrift",
+    "I DAG PÅ DOKK1",
+    34, 20, 130
+))
+
+# Automatisk arrangementsoversigt
 items.append(text(
     "Arrangementer",
     '$wg("' + DATA_URL + '", raw)$',
     19, 20, 210
 ))
+
+# Bundtekst
+items.append(text(
+    "Information",
+    "AARHUS BIBLIOTEKERNE",
+    14, 20, 870
+))
+
+# Opret widget
+preset = {
+    "preset
