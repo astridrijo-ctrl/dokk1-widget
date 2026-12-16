@@ -44,8 +44,9 @@ items.append({
     "position_anchor": "CENTER"
 })
 
-# Bibliotekets navn
+# Live arrangementer fra GitHub
 items.append(text(
-    "Bibliotek",
-    "AARHUS BIBLIOTEKERNE",
-    24, 20, 25
+    "Arrangementer",
+    '$wg("' + DATA_URL + '", raw)$',
+    19, 20, 210
+))
