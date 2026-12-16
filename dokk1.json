@@ -1,62 +1,8 @@
 {
-  "updated": "2026-12-16T18:13:16.031021+01:00",
+  "updated": "2026-12-16T18:50:58.433000+01:00",
   "date": "2026-12-16",
-  "count": 28,
+  "count": 23,
   "events": [
-    {
-      "title": "Åbent Lab",
-      "place": "Makerlab, niveau 2.2",
-      "all_day": false,
-      "start": "15:00",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-lab/2026-12-16"
-    },
-    {
-      "title": "Åndelig oprustning - mød Svend Brinkmann, Thomas Aastrup Rømer og Christian Egander Skov",
-      "place": "Store sal",
-      "all_day": false,
-      "start": "16:00",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/andelig-oprustning-mod-svend-brinkmann-thomas"
-    },
-    {
-      "title": "Årets bøger på Dokk1",
-      "place": "Lille Sal",
-      "all_day": false,
-      "start": "16:30",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1"
-    },
-    {
-      "title": "Bogklubben Kort Er Godt",
-      "place": "Mødelokale 1",
-      "all_day": false,
-      "start": "17:00",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-01-04"
-    },
-    {
-      "title": "Bogklubben Kort Er Godt",
-      "place": "Mødelokale 1",
-      "all_day": false,
-      "start": "17:00",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-02-08"
-    },
-    {
-      "title": "Bogklubben Kort Er Godt",
-      "place": "Mødelokale 1",
-      "all_day": false,
-      "start": "17:00",
-      "end": "18:00",
-      "end_iso": "2026-12-16T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-03-01"
-    },
     {
       "title": "Pigeliv",
       "place": "Lille sal",
@@ -119,6 +65,15 @@
       "end": "21:00",
       "end_iso": "2026-12-16T21:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hvordan-forsvarer-vi-os-mod-hybridkrig"
+    },
+    {
+      "title": "Kend dig selv - og bliv en bedre partner",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-16T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/kend-dig-selv-og-bliv-en-bedre-partner"
     },
     {
       "title": "Kroppen taler — lær at lytte",
@@ -232,5 +187,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/udstilling/oniverser"
     }
   ],
-  "display": "15:00–18:00  Åbent Lab\nMakerlab, niveau 2.2\n\n16:00–18:00  Åndelig oprustning - mød Svend Brinkmann, Thomas Aastrup Rømer og Christian Egander Skov\nStore sal\n\n16:30–18:00  Årets bøger på Dokk1\nLille Sal\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:30  Pigeliv\nLille sal\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal\n\n19:00–21:00  Bag overskrifterne - mine møder i Mellemøsten\nStore sal\n\n19:00–21:00  Hvordan forsvarer vi os mod hybridkrig?\nStore sal\n\n19:00–21:00  Kroppen taler — lær at lytte\nStore sal\n\n19:00–21:00  Lavt stofskifte – få viden, værktøjer og håb\nStore sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Ro i hovedet\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:30–21:00  EU - hvad nu?\nStore sal\n\nHELE DAGEN  Aarhus dengang i 1960’erne - og nu\nDokk1, Rampetrin 5\n\nHELE DAGEN  Crowdfunding\nDokk1, Rampen\n\nHELE DAGEN  De unge på afdeling vest\nDokk1, Rampen\n\nHELE DAGEN  De ældre indsatte\nDokk1, Demokrateket\n\nHELE DAGEN  Jeg er sgu min egen\nDokk1, Demokrateket\n\nHELE DAGEN  Kalk - en fortælling om et misforstået mineral\nDokk1, Udsigten\n\nHELE DAGEN  Mysteriet Jørgen – Genopstandelsen\nDokk1, Demokrateket\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
+  "display": "17:00–18:30  Pigeliv\nLille sal\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal\n\n19:00–21:00  Bag overskrifterne - mine møder i Mellemøsten\nStore sal\n\n19:00–21:00  Hvordan forsvarer vi os mod hybridkrig?\nStore sal\n\n19:00–21:00  Kend dig selv - og bliv en bedre partner\nStore sal\n\n19:00–21:00  Kroppen taler — lær at lytte\nStore sal\n\n19:00–21:00  Lavt stofskifte – få viden, værktøjer og håb\nStore sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Ro i hovedet\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:30–21:00  EU - hvad nu?\nStore sal\n\nHELE DAGEN  Aarhus dengang i 1960’erne - og nu\nDokk1, Rampetrin 5\n\nHELE DAGEN  Crowdfunding\nDokk1, Rampen\n\nHELE DAGEN  De unge på afdeling vest\nDokk1, Rampen\n\nHELE DAGEN  De ældre indsatte\nDokk1, Demokrateket\n\nHELE DAGEN  Jeg er sgu min egen\nDokk1, Demokrateket\n\nHELE DAGEN  Kalk - en fortælling om et misforstået mineral\nDokk1, Udsigten\n\nHELE DAGEN  Mysteriet Jørgen – Genopstandelsen\nDokk1, Demokrateket\n\nHELE DAGEN  Øniverser\nDokk1, rampetrin 3"
 }
