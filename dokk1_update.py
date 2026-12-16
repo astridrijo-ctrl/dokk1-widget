@@ -7,12 +7,15 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse, urlencode
 from zoneinfo import ZoneInfo
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 
 BASE='https://www.aakb.dk'
 TZ=ZoneInfo('Europe/Copenhagen')
 SESSION=requests.Session()
-SESSION.headers.update({'User-Agent':'Dokk1DailyWidget/1.0 (personal library event display)'})
+SESSION.headers.update({'User-Agent':'Mozilla/5.0 (compatible; Dokk1DailyWidget/1.0)'})
+SESSION.mount('https://', HTTPAdapter(max_retries=Retry(total=2, backoff_factor=1, status_forcelist=[429,500,502,503,504])))
 MONTHS=['januar','februar','marts','april','maj','juni','juli','august','september','oktober','november','december']
 
 def get(url):
@@ -69,7 +72,13 @@ def main():
  links=[]
  for page in range(0,5):
   page_url=url+('&page='+str(page) if page else '')
-  soup=get(page_url)
+  try:
+   soup=get(page_url)
+  except requests.RequestException as exc:
+   if page == 0:
+    raise RuntimeError(f'Kan ikke hente arrangementsoversigten: {exc}') from exc
+   print(f'Advarsel: Side {page+1} kunne ikke hentes: {exc}', file=sys.stderr)
+   break
   fresh=[u for u in event_links(soup) if u not in links]
   links.extend(fresh)
   if not fresh:break
