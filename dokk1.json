@@ -1,26 +1,7 @@
 {
-  "updated": "2026-12-17T18:35:52.283049+01:00",
+  "updated": "2026-12-17T19:16:34.281299+01:00",
   "date": "2026-12-17",
-  "count": 2,
-  "events": [
-    {
-      "title": "Studenterrådets Retshjælp",
-      "place": "Studierum 6",
-      "all_day": false,
-      "start": "16:15",
-      "end": "18:15",
-      "end_iso": "2026-12-17T18:15:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2026-12-17"
-    },
-    {
-      "title": "Common Thread: VIA Fashion Designs afgangsmodeshow 2026",
-      "place": "Dokk1, Udsigten",
-      "all_day": false,
-      "start": "18:00",
-      "end": "20:00",
-      "end_iso": "2026-12-17T20:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/common-thread"
-    }
-  ],
-  "display": "16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n18:00–20:00  Common Thread: VIA Fashion Designs afgangsmodeshow 2026\nDokk1, Udsigten"
+  "count": 0,
+  "events": [],
+  "display": "Ingen kommende arrangementer fundet."
 }
