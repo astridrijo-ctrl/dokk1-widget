@@ -1,7 +1,485 @@
 {
-  "updated": "2026-12-17T23:59:38.141936+01:00",
-  "date": "2026-12-17",
-  "count": 0,
-  "events": [],
-  "display": "Ingen kommende arrangementer fundet."
+  "updated": "2026-12-18T00:33:34.571872+01:00",
+  "date": "2026-12-18",
+  "count": 53,
+  "events": [
+    {
+      "title": "Fællessang om formiddagen på Dokk1",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:00",
+      "end_iso": "2026-12-18T11:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/faellessang-om-formiddagen-pa-dokk1/2027-01-12"
+    },
+    {
+      "title": "Fællessang om formiddagen på Dokk1",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "10:00",
+      "end": "11:00",
+      "end_iso": "2026-12-18T11:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/lyd-og-musik/faellessang-om-formiddagen-pa-dokk1/2027-02-09"
+    },
+    {
+      "title": "Skak på Altanen",
+      "place": "Altanen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "12:00",
+      "end_iso": "2026-12-18T12:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2026-12-18"
+    },
+    {
+      "title": "Strikkecafé på Dokk1",
+      "place": "Hjørnet, Dokk1",
+      "all_day": false,
+      "start": "13:00",
+      "end": "16:00",
+      "end_iso": "2026-12-18T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-20"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-27"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-03"
+    },
+    {
+      "title": "Åbent syværksted",
+      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
+      "all_day": false,
+      "start": "14:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-17"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-07"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-14"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-21"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-01-28"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-04"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-11"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-02-25"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-04"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-11"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-03-18"
+    },
+    {
+      "title": "Digital Leg for Børn og Familier",
+      "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/digital-leg-born-og-familier/2027-04-01"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-09"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-10"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-23"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-24"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-02"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-03"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-09"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-10"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-16"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-17"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-23"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-24"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-30"
+    },
+    {
+      "title": "KREAværksted",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-03-31"
+    },
+    {
+      "title": "KREAværksted: Byg dit eget spil",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-12"
+    },
+    {
+      "title": "KREAværksted: Byg dit eget spil",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-13"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-26"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-27"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-02"
+    },
+    {
+      "title": "KREAværksted: Fastelavn",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-02-03"
+    },
+    {
+      "title": "KREAværksted: Magiske tryllestave",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-19"
+    },
+    {
+      "title": "KREAværksted: Magiske tryllestave",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/kreavaerksted/2027-01-20"
+    },
+    {
+      "title": "KREAværksted: Mit nye år",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-05"
+    },
+    {
+      "title": "KREAværksted: Mit nye år",
+      "place": "Børnelab, niveau 2.1",
+      "all_day": false,
+      "start": "16:00",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-06"
+    },
+    {
+      "title": "Hverdagsmysterier: Arvegods",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-arvegods"
+    },
+    {
+      "title": "Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "17:30",
+      "end_iso": "2026-12-18T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-hvem-skaerer-flaeskestegen-ud-0"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-01-07"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-01-21"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-02-04"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-02-18"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-03-04"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-03-18"
+    },
+    {
+      "title": "Mahjongklubben på Dokk1",
+      "place": "Hjørnet",
+      "all_day": false,
+      "start": "17:30",
+      "end": "19:00",
+      "end_iso": "2026-12-18T19:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-04-01"
+    },
+    {
+      "title": "Common Thread: VIA Fashion Designs afgangsmodeshow 2026",
+      "place": "Dokk1, Udsigten",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-18T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/common-thread"
+    }
+  ],
+  "display": "10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n18:00–20:00  Common Thread: VIA Fashion Designs afgangsmodeshow 2026\nDokk1, Udsigten"
 }
