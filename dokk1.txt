@@ -1,89 +1,8 @@
-09:30–12:00  AFLYST Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-09:30–12:00  Papirværkstedet
-Verdensrummet - under Dokk1
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
-10:00–12:00  Skak på Altanen
-Altanen
-
 10:00–13:00  Åbningsceremoni Science Comes to Aarhus
 Rampen
 
 11:00–15:30  Fortællingens dag på Dokk1
 Æsken
-
-11:00–12:00  Højtlæsning fra Dickens' "Et Juleeventyr" (mest for voksne)
-Lille Sal
-
-11:00–12:00  Robotten Ibber - Katrine Bille
-Store Sal
 
 11:00–15:00  Sy gaveposer
 Verdensrummet - under Dokk1
@@ -204,6 +123,9 @@ Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1
 
 16:00–17:30  Digital Leg for Børn og Familier
 Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1
+
+16:00–17:30  KREAværksted
+Børnelab, niveau 2.1
 
 16:00–17:30  KREAværksted
 Børnelab, niveau 2.1
@@ -375,6 +297,9 @@ Studierum 6
 
 16:15–18:15  Studenterrådets Retshjælp
 Studierum 6
+
+16:30–17:30  Hverdagsmysterier: Arvegods
+Lille sal
 
 16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?
 Lille sal
