@@ -1,44 +1,7 @@
 {
-  "updated": "2026-12-18T20:11:24.463215+01:00",
+  "updated": "2026-12-18T21:31:55.890401+01:00",
   "date": "2026-12-18",
-  "count": 4,
-  "events": [
-    {
-      "title": "The Fantasy Fellowship: Chapter 2",
-      "place": "Undervisningslokale 1 (U1)",
-      "all_day": false,
-      "start": "18:00",
-      "end": "20:00",
-      "end_iso": "2026-12-18T20:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-01-05"
-    },
-    {
-      "title": "The Fantasy Fellowship: Chapter 2",
-      "place": "Undervisningslokale 1 (U1)",
-      "all_day": false,
-      "start": "18:00",
-      "end": "20:00",
-      "end_iso": "2026-12-18T20:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-02-02"
-    },
-    {
-      "title": "The Fantasy Fellowship: Chapter 2",
-      "place": "Undervisningslokale 1 (U1)",
-      "all_day": false,
-      "start": "18:00",
-      "end": "20:00",
-      "end_iso": "2026-12-18T20:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-03-02"
-    },
-    {
-      "title": "18. november, 18. november, 18. november…",
-      "place": "Store sal",
-      "all_day": false,
-      "start": "19:00",
-      "end": "20:15",
-      "end_iso": "2026-12-18T20:15:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/18-november-18-november-18-november"
-    }
-  ],
-  "display": "18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal"
+  "count": 0,
+  "events": [],
+  "display": "Ingen kommende arrangementer fundet."
 }
