@@ -1,8 +1,17 @@
 {
-  "updated": "2026-12-18T07:21:06.899007+01:00",
+  "updated": "2026-12-18T08:40:10.801631+01:00",
   "date": "2026-12-18",
-  "count": 54,
+  "count": 69,
   "events": [
+    {
+      "title": "Små væsner, store eventyr",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "09:00",
+      "end": "10:15",
+      "end_iso": "2026-12-18T10:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sma-vaesner-store-eventyr-0"
+    },
     {
       "title": "Fællessang om formiddagen på Dokk1",
       "place": "Lille sal",
@@ -40,6 +49,33 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/robotten-ibber-katrine-bille"
     },
     {
+      "title": "A Fox Under a Pink Moon",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "12:00",
+      "end": "13:45",
+      "end_iso": "2026-12-18T13:45:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/fox-under-pink-moon-0"
+    },
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-18T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-17"
+    },
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-18T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-19"
+    },
+    {
       "title": "Strikkecafé på Dokk1",
       "place": "Hjørnet, Dokk1",
       "all_day": false,
@@ -47,6 +83,33 @@
       "end": "16:00",
       "end_iso": "2026-12-18T16:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:40",
+      "end_iso": "2026-12-18T15:40:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-01-03"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:50",
+      "end_iso": "2026-12-18T15:50:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-02-07"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:50",
+      "end_iso": "2026-12-18T15:50:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-03-07"
     },
     {
       "title": "Åbent syværksted",
@@ -418,6 +481,42 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-hvem-skaerer-flaeskestegen-ud-0"
     },
     {
+      "title": "Årets bøger på Dokk1",
+      "place": "Lille Sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-01-04"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-02-08"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-18T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-03-01"
+    },
+    {
       "title": "Mahjongklubben på Dokk1",
       "place": "Hjørnet",
       "all_day": false,
@@ -488,7 +587,43 @@
       "end": "20:00",
       "end_iso": "2026-12-18T20:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/common-thread"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-18T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-01-05"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-18T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-02-02"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-18T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-03-02"
+    },
+    {
+      "title": "18. november, 18. november, 18. november…",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "20:15",
+      "end_iso": "2026-12-18T20:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/18-november-18-november-18-november"
     }
   ],
-  "display": "10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n18:00–20:00  Common Thread: VIA Fashion Designs afgangsmodeshow 2026\nDokk1, Udsigten"
+  "display": "09:00–10:15  Små væsner, store eventyr\nStore Sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n12:00–13:45  A Fox Under a Pink Moon\nStore Sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n16:30–18:00  Årets bøger på Dokk1\nLille Sal\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n18:00–20:00  Common Thread: VIA Fashion Designs afgangsmodeshow 2026\nDokk1, Udsigten\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal"
 }
