@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-19T18:25:23.110640+01:00",
+  "updated": "2026-12-19T18:56:05.115101+01:00",
   "date": "2026-12-19",
-  "count": 1,
-  "events": [
-    {
-      "title": "Årets bøger på Dokk1",
-      "place": "Lille Sal",
-      "all_day": false,
-      "start": "16:30",
-      "end": "18:00",
-      "end_iso": "2026-12-19T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1"
-    }
-  ],
-  "display": "16:30–18:00  Årets bøger på Dokk1\nLille Sal"
+  "count": 0,
+  "events": [],
+  "display": "Ingen kommende arrangementer fundet."
 }
