@@ -1,62 +1,8 @@
 {
-  "updated": "2026-12-19T14:39:41.692863+01:00",
+  "updated": "2026-12-19T15:13:47.483595+01:00",
   "date": "2026-12-19",
-  "count": 49,
+  "count": 35,
   "events": [
-    {
-      "title": "Sy gaveposer",
-      "place": "Verdensrummet - under Dokk1",
-      "all_day": false,
-      "start": "11:00",
-      "end": "15:00",
-      "end_iso": "2026-12-19T15:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/sy-gaveposer"
-    },
-    {
-      "title": "Strikkecafé på Dokk1",
-      "place": "Hjørnet, Dokk1",
-      "all_day": false,
-      "start": "13:00",
-      "end": "16:00",
-      "end_iso": "2026-12-19T16:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-19T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-20"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-19T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-27"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-19T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-03"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-19T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-17"
-    },
     {
       "title": "Digital Leg for Børn og Familier",
       "place": "Scenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1",
@@ -364,51 +310,6 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-06"
     },
     {
-      "title": "Repair Cafe",
-      "place": "Verdensrummet",
-      "all_day": false,
-      "start": "16:30",
-      "end": "19:00",
-      "end_iso": "2026-12-19T19:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-01-12"
-    },
-    {
-      "title": "Repair Cafe",
-      "place": "Verdensrummet",
-      "all_day": false,
-      "start": "16:30",
-      "end": "19:00",
-      "end_iso": "2026-12-19T19:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-01-26"
-    },
-    {
-      "title": "Repair Cafe",
-      "place": "Verdensrummet",
-      "all_day": false,
-      "start": "16:30",
-      "end": "19:00",
-      "end_iso": "2026-12-19T19:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-02-09"
-    },
-    {
-      "title": "Repair Cafe",
-      "place": "Verdensrummet",
-      "all_day": false,
-      "start": "16:30",
-      "end": "19:00",
-      "end_iso": "2026-12-19T19:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-02-23"
-    },
-    {
-      "title": "Repair Cafe",
-      "place": "Verdensrummet",
-      "all_day": false,
-      "start": "16:30",
-      "end": "19:00",
-      "end_iso": "2026-12-19T19:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/baeredygtighed-og-natur/repair-cafe/2027-03-09"
-    },
-    {
       "title": "Årets bøger på Dokk1",
       "place": "Lille Sal",
       "all_day": false,
@@ -416,34 +317,7 @@
       "end": "18:00",
       "end_iso": "2026-12-19T18:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1"
-    },
-    {
-      "title": "Liv mellem siderne",
-      "place": "Verdensrummet - under Dokk1",
-      "all_day": false,
-      "start": "19:00",
-      "end": "21:00",
-      "end_iso": "2026-12-19T21:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-01-27"
-    },
-    {
-      "title": "Liv mellem siderne",
-      "place": "Verdensrummet - under Dokk1",
-      "all_day": false,
-      "start": "19:00",
-      "end": "21:00",
-      "end_iso": "2026-12-19T21:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-02-24"
-    },
-    {
-      "title": "Liv mellem siderne",
-      "place": "Verdensrummet - under Dokk1",
-      "all_day": false,
-      "start": "19:00",
-      "end": "21:00",
-      "end_iso": "2026-12-19T21:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/liv-mellem-siderne/2027-03-31"
     }
   ],
-  "display": "11:00–15:00  Sy gaveposer\nVerdensrummet - under Dokk1\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–19:00  Repair Cafe\nVerdensrummet\n\n16:30–18:00  Årets bøger på Dokk1\nLille Sal\n\n19:00–21:00  Liv mellem siderne\nVerdensrummet - under Dokk1\n\n19:00–21:00  Liv mellem siderne\nVerdensrummet - under Dokk1\n\n19:00–21:00  Liv mellem siderne\nVerdensrummet - under Dokk1"
+  "display": "16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:30–18:00  Årets bøger på Dokk1\nLille Sal"
 }
