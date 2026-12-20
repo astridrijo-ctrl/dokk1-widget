@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-20T20:36:20.025546+01:00",
+  "updated": "2026-12-20T21:19:51.857107+01:00",
   "date": "2026-12-20",
-  "count": 1,
-  "events": [
-    {
-      "title": "18. november, 18. november, 18. november…",
-      "place": "Store sal",
-      "all_day": false,
-      "start": "19:00",
-      "end": "20:15",
-      "end_iso": "2026-12-20T20:15:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/18-november-18-november-18-november"
-    }
-  ],
-  "display": "19:00–20:15  18. november, 18. november, 18. november…\nStore sal"
+  "count": 0,
+  "events": [],
+  "display": "Ingen kommende arrangementer fundet."
 }
