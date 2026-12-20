@@ -1,7 +1,98 @@
 {
-  "updated": "2026-12-20T08:06:13.692655+01:00",
+  "updated": "2026-12-20T08:57:57.872181+01:00",
   "date": "2026-12-20",
-  "count": 0,
-  "events": [],
-  "display": "Ingen kommende arrangementer fundet."
+  "count": 10,
+  "events": [
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-20T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-17"
+    },
+    {
+      "title": "Dokk1 læser livet højt",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "13:00",
+      "end": "14:30",
+      "end_iso": "2026-12-20T14:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/dokk1-laeser-livet-hojt-19"
+    },
+    {
+      "title": "Årets bøger på Dokk1",
+      "place": "Lille Sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "18:00",
+      "end_iso": "2026-12-20T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/arets-boger-pa-dokk1"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-20T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-01-04"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-20T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-02-08"
+    },
+    {
+      "title": "Bogklubben Kort Er Godt",
+      "place": "Mødelokale 1",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:00",
+      "end_iso": "2026-12-20T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-03-01"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-20T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-01-05"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-20T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-02-02"
+    },
+    {
+      "title": "The Fantasy Fellowship: Chapter 2",
+      "place": "Undervisningslokale 1 (U1)",
+      "all_day": false,
+      "start": "18:00",
+      "end": "20:00",
+      "end_iso": "2026-12-20T20:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/fantasy-fellowship-chapter-2/2027-03-02"
+    },
+    {
+      "title": "18. november, 18. november, 18. november…",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "20:15",
+      "end_iso": "2026-12-20T20:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/18-november-18-november-18-november"
+    }
+  ],
+  "display": "13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n16:30–18:00  Årets bøger på Dokk1\nLille Sal\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n18:00–20:00  The Fantasy Fellowship: Chapter 2\nUndervisningslokale 1 (U1)\n\n19:00–20:15  18. november, 18. november, 18. november…\nStore sal"
 }
