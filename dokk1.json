@@ -1,53 +1,8 @@
 {
-  "updated": "2026-12-22T18:17:22.276007+01:00",
+  "updated": "2026-12-22T19:10:33.562486+01:00",
   "date": "2026-12-22",
-  "count": 10,
+  "count": 5,
   "events": [
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-22T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-20"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-22T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-01-27"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-22T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-03"
-    },
-    {
-      "title": "Åbent syværksted",
-      "place": "Syværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.",
-      "all_day": false,
-      "start": "14:00",
-      "end": "18:00",
-      "end_iso": "2026-12-22T18:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/abent-syvaerksted/2027-02-17"
-    },
-    {
-      "title": "Pigeliv",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "17:00",
-      "end": "18:30",
-      "end_iso": "2026-12-22T18:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/pigeliv"
-    },
     {
       "title": "Mahjongklubben på Dokk1",
       "place": "Hjørnet",
@@ -94,5 +49,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/mahjongklubben-pa-dokk1/2027-03-04"
     }
   ],
-  "display": "14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n17:00–18:30  Pigeliv\nLille sal\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet"
+  "display": "17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet\n\n17:30–19:00  Mahjongklubben på Dokk1\nHjørnet"
 }
