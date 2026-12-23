@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T06:32:35.828820+01:00",
+  "updated": "2026-12-23T07:33:06.953960+01:00",
   "date": "2026-12-23",
-  "count": 83,
+  "count": 122,
   "events": [
     {
       "title": "Små væsner, store eventyr",
@@ -137,6 +137,15 @@
       "end": "12:00",
       "end_iso": "2026-12-23T12:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-11"
+    },
+    {
+      "title": "Åbningsceremoni Science Comes to Aarhus",
+      "place": "Rampen",
+      "all_day": false,
+      "start": "10:00",
+      "end": "13:00",
+      "end_iso": "2026-12-23T13:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/skole/abningsceremoni-science-comes-aarhus-0"
     },
     {
       "title": "Dig & din baby - Leg og peg",
@@ -380,6 +389,33 @@
       "end": "15:15",
       "end_iso": "2026-12-23T15:15:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/oplev-vigga-bro-en-magisk-fortaeller"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-23T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-01-13"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-23T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-02-10"
+    },
+    {
+      "title": "Studiestøtte til studerende",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "14:00",
+      "end": "16:00",
+      "end_iso": "2026-12-23T16:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studiestotte-til-studerende/2027-03-10"
     },
     {
       "title": "Søndagsfilm",
@@ -715,6 +751,276 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/kreavaerksted/2027-01-06"
     },
     {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-14"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-21"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-01-28"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-04"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-11"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-02-25"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-03-04"
+    },
+    {
+      "title": "Matematikcafe",
+      "place": "Det Grønne Hjørne",
+      "all_day": false,
+      "start": "16:00",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/matematikcafe/2027-03-11"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "17:15",
+      "end_iso": "2026-12-23T17:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-12"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-14"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-19"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-21"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-26"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-01-28"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-02"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-04"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-09"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-11"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-16"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-18"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-23"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-02-25"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-02"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-04"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-09"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-11"
+    },
+    {
+      "title": "Studenterrådets Retshjælp",
+      "place": "Studierum 6",
+      "all_day": false,
+      "start": "16:15",
+      "end": "18:15",
+      "end_iso": "2026-12-23T18:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/studenterradets-retshjaelp/2027-03-16"
+    },
+    {
+      "title": "Hverdagsmysterier: Arvegods",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "17:30",
+      "end_iso": "2026-12-23T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-arvegods"
+    },
+    {
+      "title": "Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "16:30",
+      "end": "17:30",
+      "end_iso": "2026-12-23T17:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/hverdagsmysterier-hvem-skaerer-flaeskestegen-ud-0"
+    },
+    {
+      "title": "Vibe Coding: Skab digitale projekter med AI",
+      "place": "Møderum 2",
+      "all_day": false,
+      "start": "16:30",
+      "end": "18:00",
+      "end_iso": "2026-12-23T18:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/vibe-coding-skab-digitale-projekter-med-ai"
+    },
+    {
       "title": "Bogklubben Kort Er Godt",
       "place": "Mødelokale 1",
       "all_day": false,
@@ -742,6 +1048,51 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bogklubben-kort-er-godt/2027-03-01"
     },
     {
+      "title": "Pigeliv",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "17:00",
+      "end": "18:30",
+      "end_iso": "2026-12-23T18:30:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/pigeliv"
+    },
+    {
+      "title": "Guide til den kvindelige cyklus med Laila Tórsheim",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-23T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/guide-til-den-kvindelige-cyklus-med-laila"
+    },
+    {
+      "title": "Livskraft og håb",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-23T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/livskraft-og-hab-1"
+    },
+    {
+      "title": "Sanseløs - om AI og kampen for det frie sind",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-23T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/sanselos-om-ai-og-kampen-det-frie-sind"
+    },
+    {
+      "title": "Supernerven – forbindelsen mellem din hjerne og tarm",
+      "place": "Store sal",
+      "all_day": false,
+      "start": "19:00",
+      "end": "21:00",
+      "end_iso": "2026-12-23T21:00:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/supernerven-forbindelsen-mellem-din-hjerne-og"
+    },
+    {
       "title": "Ude for uden",
       "place": "Store sal",
       "all_day": false,
@@ -751,5 +1102,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/ude-uden"
     }
   ],
-  "display": "09:00–10:15  Små væsner, store eventyr\nStore Sal\n\n10:00–11:00  Dig & din baby - Babymassage og zoneterapi\nÆsken\n\n10:00–11:30  Dig & din baby - Babyrytmik\nÆsken\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n11:00–12:00  AFLYST: Højtlæsning fra Dickens' \"Et Juleeventyr\" (mest for voksne)\nLille Sal\n\n11:00–11:30  Eventyrlige fortællinger for børn\nÆsken\n\n11:00–15:30  Fortællingens dag på Dokk1\nÆsken\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n11:00–14:00  TEGN OG LYT MED PROJEKTORMAPPING\nIrislab\n\n11:30–12:00  Eventyrlige fortællinger for børn\nÆsken\n\n12:00–13:45  A Fox Under a Pink Moon\nStore Sal\n\n12:00–13:30  Dig & din baby - Babyrytmik\nÆsken\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–12:50  Livet Er En Drøm - meditationskoncert (den kl. 12)\nLille Sal\n\n13:00–15:00  Bookish - drop-in bogklub om Klara og Solen\nHent billetter\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:00  Lyt i mørket: Mozarts 'Requiem'\nStore Sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–14:50  Livet Er En Drøm - meditationskoncert (den kl. 14)\nLille Sal\n\n14:00–15:15  Oplev Vigga Bro – en magisk fortæller\nStore sal\n\n14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n19:00–21:00  Ude for uden\nStore sal"
+  "display": "09:00–10:15  Små væsner, store eventyr\nStore Sal\n\n10:00–11:00  Dig & din baby - Babymassage og zoneterapi\nÆsken\n\n10:00–11:30  Dig & din baby - Babyrytmik\nÆsken\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–11:00  Fællessang om formiddagen på Dokk1\nLille sal\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–13:00  Åbningsceremoni Science Comes to Aarhus\nRampen\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n11:00–12:00  AFLYST: Højtlæsning fra Dickens' \"Et Juleeventyr\" (mest for voksne)\nLille Sal\n\n11:00–11:30  Eventyrlige fortællinger for børn\nÆsken\n\n11:00–15:30  Fortællingens dag på Dokk1\nÆsken\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n11:00–14:00  TEGN OG LYT MED PROJEKTORMAPPING\nIrislab\n\n11:30–12:00  Eventyrlige fortællinger for børn\nÆsken\n\n12:00–13:45  A Fox Under a Pink Moon\nStore Sal\n\n12:00–13:30  Dig & din baby - Babyrytmik\nÆsken\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–12:50  Livet Er En Drøm - meditationskoncert (den kl. 12)\nLille Sal\n\n13:00–15:00  Bookish - drop-in bogklub om Klara og Solen\nHent billetter\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:00  Lyt i mørket: Mozarts 'Requiem'\nStore Sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–14:50  Livet Er En Drøm - meditationskoncert (den kl. 14)\nLille Sal\n\n14:00–15:15  Oplev Vigga Bro – en magisk fortæller\nStore sal\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–16:00  Studiestøtte til studerende\nStudierum 6\n\n14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n15:00–16:15  Rundvisning på Dokk1\nInformationen, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:00–18:00  Matematikcafe\nDet Grønne Hjørne\n\n16:15–17:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n16:30–18:00  Vibe Coding: Skab digitale projekter med AI\nMøderum 2\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:00  Bogklubben Kort Er Godt\nMødelokale 1\n\n17:00–18:30  Pigeliv\nLille sal\n\n19:00–21:00  Guide til den kvindelige cyklus med Laila Tórsheim\nLille sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal\n\n19:00–21:00  Ude for uden\nStore sal"
 }
