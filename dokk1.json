@@ -1,7 +1,53 @@
 {
-  "updated": "2026-12-25T07:23:06.507255+01:00",
+  "updated": "2026-12-25T08:42:32.977687+01:00",
   "date": "2026-12-25",
-  "count": 0,
-  "events": [],
-  "display": "Ingen kommende arrangementer fundet."
+  "count": 5,
+  "events": [
+    {
+      "title": "Små væsner, store eventyr",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "09:00",
+      "end": "10:15",
+      "end_iso": "2026-12-25T10:15:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sma-vaesner-store-eventyr-0"
+    },
+    {
+      "title": "A Fox Under a Pink Moon",
+      "place": "Store Sal",
+      "all_day": false,
+      "start": "12:00",
+      "end": "13:45",
+      "end_iso": "2026-12-25T13:45:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/fox-under-pink-moon-0"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:40",
+      "end_iso": "2026-12-25T15:40:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-01-03"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:50",
+      "end_iso": "2026-12-25T15:50:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-02-07"
+    },
+    {
+      "title": "Søndagsfilm",
+      "place": "Lille sal",
+      "all_day": false,
+      "start": "14:00",
+      "end": "15:50",
+      "end_iso": "2026-12-25T15:50:00+01:00",
+      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-03-07"
+    }
+  ],
+  "display": "09:00–10:15  Små væsner, store eventyr\nStore Sal\n\n12:00–13:45  A Fox Under a Pink Moon\nStore Sal\n\n14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal"
 }
