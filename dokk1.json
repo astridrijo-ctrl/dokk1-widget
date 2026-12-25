@@ -1,35 +1,7 @@
 {
-  "updated": "2026-12-25T15:41:56.675997+01:00",
+  "updated": "2026-12-25T16:27:22.150847+01:00",
   "date": "2026-12-25",
-  "count": 3,
-  "events": [
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:40",
-      "end_iso": "2026-12-25T15:40:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-01-03"
-    },
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:50",
-      "end_iso": "2026-12-25T15:50:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-02-07"
-    },
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:50",
-      "end_iso": "2026-12-25T15:50:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-03-07"
-    }
-  ],
-  "display": "14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal"
+  "count": 0,
+  "events": [],
+  "display": "Ingen kommende arrangementer fundet."
 }
