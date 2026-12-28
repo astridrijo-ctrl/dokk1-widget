@@ -1,98 +1,8 @@
 {
-  "updated": "2026-12-28T12:17:45.368068+01:00",
+  "updated": "2026-12-28T13:16:13.882444+01:00",
   "date": "2026-12-28",
-  "count": 19,
+  "count": 6,
   "events": [
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-08"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-15"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-22"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-01-29"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-05"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-12"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-19"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-02-26"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-04"
-    },
-    {
-      "title": "Skak på Altanen",
-      "place": "Altanen",
-      "all_day": false,
-      "start": "10:00",
-      "end": "12:00",
-      "end_iso": "2026-12-28T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-11"
-    },
     {
       "title": "Livet Er En Drøm - meditationskoncert (den kl. 12)",
       "place": "Lille Sal",
@@ -119,33 +29,6 @@
       "end": "15:00",
       "end_iso": "2026-12-28T15:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/litteratur/bookish-drop-bogklub-om-klara-og-solen"
-    },
-    {
-      "title": "Spørgehjørne for slægtsforskere",
-      "place": "Hjørnet",
-      "all_day": false,
-      "start": "13:00",
-      "end": "16:00",
-      "end_iso": "2026-12-28T16:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-01-12"
-    },
-    {
-      "title": "Spørgehjørne for slægtsforskere",
-      "place": "Hjørnet",
-      "all_day": false,
-      "start": "13:00",
-      "end": "16:00",
-      "end_iso": "2026-12-28T16:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-02-09"
-    },
-    {
-      "title": "Spørgehjørne for slægtsforskere",
-      "place": "Hjørnet",
-      "all_day": false,
-      "start": "13:00",
-      "end": "16:00",
-      "end_iso": "2026-12-28T16:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/hjaelp-og-vejledning/sporgehjorne-slaegtsforskere/2027-03-09"
     },
     {
       "title": "Livet Er En Drøm - meditationskoncert (den kl. 14)",
@@ -175,5 +58,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/talk-mysteriet-jorgen-genopstandelsen"
     }
   ],
-  "display": "10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n12:00–12:50  Livet Er En Drøm - meditationskoncert (den kl. 12)\nLille Sal\n\n13:00–14:00  Aflyst: Lyt i mørket: Mozarts 'Requiem'\nStore Sal\n\n13:00–15:00  Bookish - drop-in bogklub om Klara og Solen\nHent billetter\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n13:00–16:00  Spørgehjørne for slægtsforskere\nHjørnet\n\n14:00–14:50  Livet Er En Drøm - meditationskoncert (den kl. 14)\nLille Sal\n\n14:00–15:15  Oplev Vigga Bro – en magisk fortæller\nStore sal\n\n19:00–21:00  Talk: Mysteriet Jørgen - Genopstandelsen\nDokk1, Lillesal"
+  "display": "12:00–12:50  Livet Er En Drøm - meditationskoncert (den kl. 12)\nLille Sal\n\n13:00–14:00  Aflyst: Lyt i mørket: Mozarts 'Requiem'\nStore Sal\n\n13:00–15:00  Bookish - drop-in bogklub om Klara og Solen\nHent billetter\n\n14:00–14:50  Livet Er En Drøm - meditationskoncert (den kl. 14)\nLille Sal\n\n14:00–15:15  Oplev Vigga Bro – en magisk fortæller\nStore sal\n\n19:00–21:00  Talk: Mysteriet Jørgen - Genopstandelsen\nDokk1, Lillesal"
 }
