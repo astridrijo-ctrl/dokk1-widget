@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-29T13:31:15.687040+01:00",
+  "updated": "2026-12-29T14:44:58.998602+01:00",
   "date": "2026-12-29",
-  "count": 10,
+  "count": 9,
   "events": [
-    {
-      "title": "Dig & din baby - Babyrytmik",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "12:00",
-      "end": "13:30",
-      "end_iso": "2026-12-29T13:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-babyrytmik-16"
-    },
     {
       "title": "Fars legestue",
       "place": "Mød andre fædre og få inspiration til leg med dit barn.",
@@ -94,5 +85,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-11"
     }
   ],
-  "display": "12:00–13:30  Dig & din baby - Babyrytmik\nÆsken\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn."
+  "display": "12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn."
 }
