@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-30T11:29:44.082051+01:00",
+  "updated": "2026-12-30T12:16:15.084992+01:00",
   "date": "2026-12-30",
-  "count": 94,
+  "count": 74,
   "events": [
-    {
-      "title": "Dig & din baby - Babymassage og zoneterapi",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "10:00",
-      "end": "11:00",
-      "end_iso": "2026-12-30T11:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-babymassage-og-zoneterapi-15"
-    },
-    {
-      "title": "Dig & din baby - Babyrytmik",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "10:00",
-      "end": "11:30",
-      "end_iso": "2026-12-30T11:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-babyrytmik-14"
-    },
     {
       "title": "Skak på Altanen",
       "place": "Altanen",
@@ -112,33 +94,6 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/spil-og-teknologi/skak-pa-altanen/2027-03-11"
     },
     {
-      "title": "Dig & din baby - Leg og peg",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "10:30",
-      "end": "11:15",
-      "end_iso": "2026-12-30T11:15:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-leg-og-peg/2027-01-22"
-    },
-    {
-      "title": "Dig & din baby - Leg og peg",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "10:30",
-      "end": "11:15",
-      "end_iso": "2026-12-30T11:15:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-leg-og-peg/2027-02-05"
-    },
-    {
-      "title": "Eventyrlige fortællinger for børn",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "11:00",
-      "end": "11:30",
-      "end_iso": "2026-12-30T11:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/eventyrlige-fortaellinger-born-19"
-    },
-    {
       "title": "Litteratur & linoleumstryk",
       "place": "U1",
       "all_day": false,
@@ -166,114 +121,6 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/tegn-og-lyt-med-projektormapping"
     },
     {
-      "title": "Eventyrlige fortællinger for børn",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "11:30",
-      "end": "12:00",
-      "end_iso": "2026-12-30T12:00:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/eventyrlige-fortaellinger-born-21"
-    },
-    {
-      "title": "A Fox Under a Pink Moon",
-      "place": "Store Sal",
-      "all_day": false,
-      "start": "12:00",
-      "end": "13:45",
-      "end_iso": "2026-12-30T13:45:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/fox-under-pink-moon-0"
-    },
-    {
-      "title": "Dig & din baby - Babyrytmik",
-      "place": "Æsken",
-      "all_day": false,
-      "start": "12:00",
-      "end": "13:30",
-      "end_iso": "2026-12-30T13:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/dig-din-baby-babyrytmik-16"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-07"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-14"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-21"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-01-28"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-04"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-11"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-02-25"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-04"
-    },
-    {
-      "title": "Fars legestue",
-      "place": "Mød andre fædre og få inspiration til leg med dit barn.",
-      "all_day": false,
-      "start": "12:00",
-      "end": "14:30",
-      "end_iso": "2026-12-30T14:30:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/born/fars-legestue/2027-03-11"
-    },
-    {
       "title": "Dokk1 læser livet højt",
       "place": "Lille sal",
       "all_day": false,
@@ -299,33 +146,6 @@
       "end": "16:00",
       "end_iso": "2026-12-30T16:00:00+01:00",
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/kreativitet/strikkecafe-pa-dokk1/2027-01-02"
-    },
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:40",
-      "end_iso": "2026-12-30T15:40:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-01-03"
-    },
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:50",
-      "end_iso": "2026-12-30T15:50:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-02-07"
-    },
-    {
-      "title": "Søndagsfilm",
-      "place": "Lille sal",
-      "all_day": false,
-      "start": "14:00",
-      "end": "15:50",
-      "end_iso": "2026-12-30T15:50:00+01:00",
-      "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/film/sondagsfilm/2027-03-07"
     },
     {
       "title": "Åbent syværksted",
@@ -850,5 +670,5 @@
       "url": "https://www.aakb.dk/hovedbiblioteket/arrangementer/viden-og-demokrati/supernerven-forbindelsen-mellem-din-hjerne-og"
     }
   ],
-  "display": "10:00–11:00  Dig & din baby - Babymassage og zoneterapi\nÆsken\n\n10:00–11:30  Dig & din baby - Babyrytmik\nÆsken\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n10:30–11:15  Dig & din baby - Leg og peg\nÆsken\n\n11:00–11:30  Eventyrlige fortællinger for børn\nÆsken\n\n11:00–14:00  Litteratur & linoleumstryk\nU1\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n11:00–14:00  TEGN OG LYT MED PROJEKTORMAPPING\nIrislab\n\n11:30–12:00  Eventyrlige fortællinger for børn\nÆsken\n\n12:00–13:45  A Fox Under a Pink Moon\nStore Sal\n\n12:00–13:30  Dig & din baby - Babyrytmik\nÆsken\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n12:00–14:30  Fars legestue\nMød andre fædre og få inspiration til leg med dit barn.\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–15:40  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–15:50  Søndagsfilm\nLille sal\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:15–17:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n16:30–18:00  Vibe Coding: Skab digitale projekter med AI\nMøderum 2\n\n17:00–18:30  Pigeliv\nLille sal\n\n19:00–21:00  Guide til den kvindelige cyklus med Laila Tórsheim\nLille sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal"
+  "display": "10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n10:00–12:00  Skak på Altanen\nAltanen\n\n11:00–14:00  Litteratur & linoleumstryk\nU1\n\n11:00–12:00  Robotten Ibber - Katrine Bille\nStore Sal\n\n11:00–14:00  TEGN OG LYT MED PROJEKTORMAPPING\nIrislab\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–14:30  Dokk1 læser livet højt\nLille sal\n\n13:00–16:00  Strikkecafé på Dokk1\nHjørnet, Dokk1\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n14:00–18:00  Åbent syværksted\nSyværkstedet holder åbent onsdage kl. 14-18. Her kan du reparere dit tøj eller kaste dig ud i nye projekter.\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  Digital Leg for Børn og Familier\nScenetrappen/LEGO Værkstedet i Børnebiblioteket, Dokk1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Byg dit eget spil\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Fastelavn\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Magiske tryllestave\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:00–17:30  KREAværksted: Mit nye år\nBørnelab, niveau 2.1\n\n16:15–17:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:15–18:15  Studenterrådets Retshjælp\nStudierum 6\n\n16:30–17:30  Hverdagsmysterier: Arvegods\nLille sal\n\n16:30–17:30  Hverdagsmysterier: Hvem skærer flæskestegen ud, og hvad koster det dem?\nLille sal\n\n16:30–18:00  Vibe Coding: Skab digitale projekter med AI\nMøderum 2\n\n17:00–18:30  Pigeliv\nLille sal\n\n19:00–21:00  Guide til den kvindelige cyklus med Laila Tórsheim\nLille sal\n\n19:00–21:00  Livskraft og håb\nStore sal\n\n19:00–21:00  Sanseløs - om AI og kampen for det frie sind\nStore sal\n\n19:00–21:00  Supernerven – forbindelsen mellem din hjerne og tarm\nStore sal"
 }
